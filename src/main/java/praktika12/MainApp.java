@@ -34,3 +34,4 @@ public class MainApp {
         plate.addFood(15);
         plate.info();
     }
+}

@@ -16,18 +16,19 @@ public class Plate {
 
     public void addFood(int amount) {
         currentAmountOfFood += amount;
-        if (currentAmountOfFood > maxAmountOfFodd){
+        if (currentAmountOfFood > maxAmountOfFodd) {
             System.out.println("Превысили обьем еды " + amount + "/" + maxAmountOfFodd + " еды");
             System.out.println("тарелка пополнилась");
             currentAmountOfFood = maxAmountOfFodd;
         }
     }
-    public boolean decreaseFood(int amount){
-        if (currentAmountOfFood - amount >= 0 ){
+
+    public boolean decreaseFood(int amount) {
+        if (currentAmountOfFood - amount >= 0) {
             currentAmountOfFood -= amount;
-            return  true;
+            return true;
         } else {
             return false;
         }
     }
-
+}
