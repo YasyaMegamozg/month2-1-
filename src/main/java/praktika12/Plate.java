@@ -1,8 +1,8 @@
 package praktika12;
 
 public class Plate {
-    int maxAmountOfFodd;
-    int currentAmountOfFood;
+    private int maxAmountOfFodd;
+    private int currentAmountOfFood;
 
 
     public Plate(int maxAmountOfFodd) {
